@@ -2,3 +2,6 @@ Elementary: Agape Christian Academy
 Year Graduated: 2016-2017
 Highschool: Mindanao Institute
 Year Graduated: 2022-2023
+College: Caraga State University
+Program: BSINFOTECH
+Year Level: 3rd Year 
