@@ -5,3 +5,9 @@ Gender: Male
 Age: 21
 Birthdate: January 21, 2004
 Contacts: 09700667236
+Birth Of Place: Notre Dame hospital 
+Religion: Christian
+Father's Name: Paruc D. Maruhom
+Occupation: DPWH Attorney
+Mother's Name: Ivy Grace F. Egot
+Occupation: Station Head
